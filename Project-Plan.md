@@ -77,13 +77,13 @@ Visibility and feedback, human control, error tolerance, calibrated trust, respo
 
 ## 11. Roles
 | Role | Person | Second Person |
-|---|---|
+|---|---|---|
 | Project manager | Hashir Sarfaraz Mian | Alexandr Tichonov |
 | Research lead | [Hashir Sarfaraz Mian | Thaqi Sadathulla Syed |
-| Design lead | Muslima Akhmedova |
-| Implementation lead | Alexandr Tichonov | Alen Yildiz
-| Evaluation lead | Demirhan Demir |
-| Documentation lead | Muslima Akhmedova |
+| Design lead | Muslima Akhmedova |  |
+| Implementation lead | Alexandr Tichonov | Alen Yildiz |
+| Evaluation lead | Demirhan Demir |  |
+| Documentation lead | Muslima Akhmedova |  |
 
 (One person can take two. Everyone takes part in everything.)
 
