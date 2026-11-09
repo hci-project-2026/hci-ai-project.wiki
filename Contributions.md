@@ -13,9 +13,9 @@ Roles are a guideline; everyone takes part in everything.
 | Muslima Akhmedova | Design lead | Documentation lead |
 | Demirhan Demir | Evaluation lead | |
 | Hashir Sarfaraz Mian | Research lead | Project manager |
-| Thaqi Sadathulla Syed | Research lead | |
+| Thaqi Sadathulla Syed | | |
 | Alexandr Tichonov | Implementation lead | |
-| Alen Yildiz | Implementation lead | |
+| Alen Yildiz | | |
 
 **
 
@@ -88,6 +88,7 @@ Every member must be able to explain the functions they committed. Use this tabl
 
 | Presentation | Date | Presenter | Slides prepared by |
 |---|---|---|---|
+| 1 | Tue 27 Oct | Alexandr Tichonov | Alexandr Tichonov |
 | 2 | Tue 17 Nov | | |
 | 3 | Tue 1 Dec | | |
 | Final | Tue 15 Dec | | |
@@ -98,4 +99,7 @@ Every member must be able to explain the functions they committed. Use this tabl
 
 | Date | Attendees | Notes link |
 |---|---|---|
-| | | |
+| Sun 25 Oct | Alexandr Tichonov, Muslima Akhmedova, Thaqi Sadathulla Syed, Demirhan Demir |  |
+| Sun 1 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir | |
+| Sun 8 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian | |
+| Mon 9 Nov | | |
