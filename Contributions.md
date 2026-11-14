@@ -82,7 +82,7 @@ The presenter is chosen at random from those who have not presented yet.
 
 | Date | Attendees |
 |---|---|
-| Sun 25 Oct | Alexandr Tichonov, Muslima Akhmedova, Thaqi Sadathulla Syed, Demirhan Demir |
+| Mon 26 Oct | Alexandr Tichonov, Muslima Akhmedova, Thaqi Sadathulla Syed, Demirhan Demir |
 | Sun 1 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir |
 | Sun 8 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian |
 | Mon 9 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir, Alen Yildiz |
