@@ -13,11 +13,11 @@ One entry per week: what was done, by whom, what was learned, what is next, and 
 |---|---|---|
 | Read all 18 briefs and chose Brief 6, "Delegating to AI Agents: Interfaces That Make Checking Easy" | Whole team | |
 | Created the GitHub repository and enabled the wiki | Muslima Akhmedova | |
-| Wrote the first draft of the project plan (problem, users, scenarios, research question, hypotheses, conditions A/B/C, requirements with acceptance criteria, measures, timeline, risks) |  | [Project Plan](Project-Plan) |
+| Wrote the first draft of the project plan (problem, users, scenarios, research question, hypotheses, conditions A/B/C, requirements with acceptance criteria, measures, timeline, risks) | Muslima Akhmedova | [Project Plan](Project-Plan) |
 | Wrote the README (project description, research question, conditions, privacy and AI-use statement) |  | |
 | Proposed team roles | Whole team | [Contributions](Contributions) |
-| Created the Contributions page |  | [Contributions](Contributions) |
-| Emailed the repository URL and the number and title of our brief to the lecturer |  | |
+| Created the Contributions page | Muslima Akhmedova | [Contributions](Contributions) |
+| Emailed the repository URL and the number and title of our brief to the lecturer | Muslima Akhmedova | |
 
 ### Decisions
 - **Brief:** we chose Brief 6 because it lets us study over-trust in AI output and responsibility, which fits a within-subject study with planted errors.
@@ -26,10 +26,10 @@ One entry per week: what was done, by whom, what was learned, what is next, and 
 - **Data:** synthetic documents only. Student ID numbers are not published in the repository.
 - **Roles (proposed):**
   - Project manager: Hashir Sarfaraz Mian 
-  - Research lead: Hashir Sarfaraz Mian and Thaqi Sadathulla Syed
+  - Research lead: Hashir Sarfaraz Mian
   - Design lead: Muslima Akhmedova 
-  - Evaluation lead: Demirhan Demir
-  - Implementation leads: Alexandr Tichonov and Alen Yildiz
+  - Evaluation lead: Demirhan Demir and Alen Yildiz
+  - Implementation leads: Alexandr Tichonov
   - Documentation lead: Muslima Akhmedova
 
 ### What we learned
@@ -44,12 +44,12 @@ One entry per week: what was done, by whom, what was learned, what is next, and 
 | Task | Owner | Due |
 |---|---|---|
 | Confirm roles and fill remaining placeholders in the plan | Whole team | [date] |
-| Choose the tech stack (Python or JavaScript web app) and check it runs on an Ubuntu lab computer |  | [date] |
-| Related work: papers and existing products on AI over-trust, verification interfaces and audit trails | | [date] |
-| Interview or survey 3-5 potential users about how they check documents |  | [date] |
+| Choose the tech stack (Python or JavaScript web app) and check it runs on an Ubuntu lab computer | Alexandr Tichonov | [date] |
+| Related work: papers and existing products on AI over-trust, verification interfaces and audit trails | Hashir Sarfaraz Mian | [date] |
+| Interview or survey 3-5 potential users about how they check documents | Hashir Sarfaraz Mian | [date] |
 | Write the requirements list from the research | Whole team | [date] |
-| Draft the synthetic documents and plan the planted errors |  | [date] |
-| Create the GitHub Issues and Project board for these tasks | | [date] |
+| Draft the synthetic documents and plan the planted errors | Muslim Akhmedova | [date] |
+| Create the GitHub Issues and Project board for these tasks | Muslima Akhmedova | [date] |
 | Start preparing Presentation 2 (slides due Mon 16 Nov) | Whole team | 16 Nov |
 
 ### Time spent
