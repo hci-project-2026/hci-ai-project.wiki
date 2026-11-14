@@ -1,66 +1,74 @@
 # Weekly Log
 
-One entry per week: what was done, by whom, what was learned, what is next, and any problems or decisions. Newest entry at the top.
+One entry per week, newest first: what was done and by whom, decisions, what we learned, problems, and what is next.
 
 ---
 
-## Week 1 (): Setup and planning
+## Week 3 (9–15 Nov): Design
 
-**Log written:** 2 Nov 2026
-
-### What was done
-| Task | Done by | Link |
+| Done | By | Link |
 |---|---|---|
-| Read all 18 briefs and chose Brief 6, "Delegating to AI Agents: Interfaces That Make Checking Easy" | Whole team | |
-| Created the GitHub repository and enabled the wiki | Muslima Akhmedova | |
-| Wrote the first draft of the project plan (problem, users, scenarios, research question, hypotheses, conditions A/B/C, requirements with acceptance criteria, measures, timeline, risks) | Muslima Akhmedova | [Project Plan](Project-Plan) |
-| Wrote the README (project description, research question, conditions, privacy and AI-use statement) |  | |
-| Proposed team roles | Whole team | [Contributions](Contributions) |
-| Created the Contributions page | Muslima Akhmedova | [Contributions](Contributions) |
-| Emailed the repository URL and the number and title of our brief to the lecturer | Muslima Akhmedova | |
+| Created sketches, storyboard, user flow and wireframes for Conditions A, B and C in Figma. Built a clickable low-fidelity prototype of Condition C and tested it with 2 people. Wrote the design document and uploaded the images.  | Muslima Akhmedova | [Design](../blob/main/Design/design.md) |
+| Created the synthetic client documents and AI summaries with planted mistakes for the study | Muslima Akhmedova | [study-materials](../tree/main/study-materials) |
+| Prepared the slides for Presentation 2 | Muslima Akhmedova | |
 
-### Decisions
-- **Brief:** we chose Brief 6 because it lets us study over-trust in AI output and responsibility, which fits a within-subject study with planted errors.
-- **Study design (draft):** within-subject, three conditions (A plain answer, B sources and confidence, C our own design with checking workflow, approval and audit log), counterbalanced order, practice round first.
-- **Acceptance criteria:** drafted before any testing (e.g. at least 80% of planted errors found in condition C, SUS of at least 68). To be confirmed as a team in week 2.
-- **Data:** synthetic documents only. Student ID numbers are not published in the repository.
-- **Roles (proposed):**
-  - Project manager: Hashir Sarfaraz Mian 
-  - Research lead: Hashir Sarfaraz Mian
-  - Design lead: Muslima Akhmedova 
-  - Evaluation lead: Demirhan Demir and Alen Yildiz
-  - Implementation leads: Alexandr Tichonov
-  - Documentation lead: Muslima Akhmedova
+**Decisions**
+- Condition C will be a hybrid: a claim queue for decisions and sign-off, next to a document viewer with highlighted sources.
+- The study uses three matched client files plus a practice file, so no participant sees the same file twice.
 
-### What we learned
-- The framework requires requirements to be testable and acceptance criteria to be set before testing, so we wrote them into the plan now.
-- Every member must be able to explain the code they commit, and AI use must be declared, so we added an AI-use table to the README.
 
-### Problems
-- The submission email and plan were finished at the end of the week rather than earlier. From now on we plan tasks on the board at the start of each week.
-- Open placeholders in the plan: participant group, time target for R3, and technology stack.
+**Learned:** the low-fidelity test showed that the per-claim decisions and the blocked sign-off were understood without explanation.
 
-### Next steps (week of 2 Nov)
-| Task | Owner | Due |
+**Problems:** none this week.
+
+**Next (week 4):** Presentation 2 on Tue 17 Nov; start prototype v1 with the core checking flow (Alexandr Tichonov); pilot test with a classmate.
+
+**AI tools:** AI was used to support with synthetic documents, storyboard, and the design document.
+
+---
+
+## Week 2 (2–8 Nov): Repository and research
+
+| Done | By | Link |
 |---|---|---|
-| Confirm roles and fill remaining placeholders in the plan | Whole team | [date] |
-| Choose the tech stack (Python or JavaScript web app) and check it runs on an Ubuntu lab computer | Alexandr Tichonov | [date] |
-| Related work: papers and existing products on AI over-trust, verification interfaces and audit trails | Hashir Sarfaraz Mian | [date] |
-| Interview or survey 3-5 potential users about how they check documents | Hashir Sarfaraz Mian | [date] |
-| Write the requirements list from the research | Whole team | [date] |
-| Draft the synthetic documents and plan the planted errors | Muslim Akhmedova | [date] |
-| Create the GitHub Issues and Project board for these tasks | Muslima Akhmedova | [date] |
-| Start preparing Presentation 2 (slides due Mon 16 Nov) | Whole team | 16 Nov |
+| Created the GitHub repository, README and wiki. Added the Project Plan, Contributions and Weekly Log pages. Emailed the repository URL and chosen brief to the lecturer | Muslima Akhmedova | [README](../blob/main/README.md), [Project Plan](Project-Plan), [Contributions](Contributions) |
+| Wrote the literature review | Hashir Sarfaraz Mian | [Literature review](../blob/main/Research/literature_review.md) |
+| Wrote the analysis of existing solutions | Hashir Sarfaraz Mian | [Existing solutions](../blob/main/Research/analysis_of_existing_solutions.md) |
+| Wrote the secondary user research analysis | Hashir Sarfaraz Mian | [User research](../blob/main/Research/secondary_user_research_analysis.md) |
+| Wrote the user requirements with acceptance criteria | Hashir Sarfaraz Mian | [User requirements](../blob/main/Research/user_requirements.md) |
 
-### Time spent
-| Member | Approx. hours |
-|---|---|
-| Muslima Akhmedova | |
-| Demirhan Demir | |
-| Hashir Sarfaraz Mian | |
-| Thaqi Sadathulla Syed | |
-| Alexandr Tichonov | |
-| Alen Yildiz | |
+**Decisions**
+- Within-subject study with three conditions (A plain answer, B sources and confidence, C our own design), counterbalanced order and a practice round.
+- Acceptance criteria set before testing, for example at least 80% of planted errors found in Condition C and a SUS score of at least 68.
+- User research is based on published user studies instead of our own interviews; this is stated as a limitation.
 
-### AI tools used this week
-[List tools and what for, or write "None".]
+**Learned:** existing tools show sources but lack claim-by-claim decisions, a sign-off step and an audit record. This gap is the focus of our design.
+
+**Problems:** none this week.
+
+**Next (week 3):** design phase: sketches, storyboard, wireframes and a tested low-fidelity prototype; synthetic documents; slides for Presentation 2.
+
+**AI tools:** used for the research documents, as declared at the end of each file.
+
+---
+
+## Week 1 (26 Oct – 1 Nov): Presentation 1 
+
+| Done | By | Link |
+|---|---|---|
+| Prepared slides for the presentation | Alexandr Tichonov | |
+| Gave the presentation on the lecture topic "Interacting with large language models: How much do we hand over?" | Alexandr Tichonov | |
+| Chose brief 6, "Delegating to AI Agents: Interfaces That Make Checking Easy" | Whole team | |
+| Agreed team roles | Whole team | [Contributions](Contributions) |
+
+**Decisions**
+- Brief 6, because it lets us study over-trust in AI output and responsibility with a within-subject study and planted errors.
+- Roles: project manager and research lead Hashir Sarfaraz Mian; design and documentation lead Muslima Akhmedova; implementation lead Alexandr Tichonov; evaluation leads Demirhan Demir and Alen Yildiz.
+
+**Learned:** requirements must be testable, acceptance criteria must be set before testing, and AI use must be declared.
+
+**Problems:** the brief was chosen at the end of the week, so the repository and plan were created at the start of week 2.
+
+**Next (week 2):** create the repository and wiki; write the project plan; research related work and existing products; write the requirements.
+
+**AI tools:** "None".
