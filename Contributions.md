@@ -15,7 +15,7 @@ Roles are a guideline; everyone takes part in everything.
 | Hashir Sarfaraz Mian | Research lead | Project manager |
 | Thaqi Sadathulla Syed | | |
 | Alexandr Tichonov | Implementation lead | |
-| Alen Yildiz | | |
+| Alen Yildiz | Evaluation lead | |
 
 **
 
@@ -102,4 +102,4 @@ Every member must be able to explain the functions they committed. Use this tabl
 | Sun 25 Oct | Alexandr Tichonov, Muslima Akhmedova, Thaqi Sadathulla Syed, Demirhan Demir |  |
 | Sun 1 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir | |
 | Sun 8 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian | |
-| Mon 9 Nov | | |
+| Mon 9 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir, Alen Yildiz | |
