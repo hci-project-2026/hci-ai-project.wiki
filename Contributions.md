@@ -39,6 +39,7 @@ Roles are a guideline; everyone takes part in everything.
 | Week | Contribution | Evidence |
 |---|---|---|
 | 1 | Prepared the slides for Presentation 1 and presented it | |
+| 2 | Implementation of Conditions A and B| |
 
 ### Demirhan Demir
 | Week | Contribution | Evidence |
@@ -62,7 +63,7 @@ The presenter is chosen at random from those who have not presented yet.
 | Presentation | Date | Presenter | Slides prepared by |
 |---|---|---|---|
 | 1 | Tue 27 Oct | Alexandr Tichonov | Alexandr Tichonov |
-| 2 | Tue 17 Nov | | Muslima Akhmedova |
+| 2 | Tue 17 Nov | Muslima Akhmedova | Muslima Akhmedova |
 | 3 | Tue 1 Dec | | |
 | Final | Tue 15 Dec | | |
 
@@ -86,3 +87,4 @@ The presenter is chosen at random from those who have not presented yet.
 | Sun 1 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir |
 | Sun 8 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian |
 | Mon 9 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir, Alen Yildiz |
+| Mon 23 Nov | Alexandr Tichonov, Hashir Sarfaraz Mian |
