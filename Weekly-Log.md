@@ -4,6 +4,27 @@ One entry per week, newest first: what was done and by whom, decisions, what we 
 
 ---
 
+## Week 4 (16–22 Nov): Implementation - Prototype 1
+| Done | By | Link |
+|---|---|---|
+| Conditions A and B were implemented| Alexandr Tichonov | |
+|  | Alexandr Tichonov|  |
+| | Alexandr Tichonov | |
+
+**Decisions**
+- 
+- 
+
+
+**Learned:**
+
+**Problems:** none this week.
+
+**Next (week 5):** Presentation 3 on Tue 1 Dec; start prototype v2 with the Condition C; pilot test with a classmate.
+
+**AI tools:** 
+---
+
 ## Week 3 (9–15 Nov): Design
 
 | Done | By | Link |
