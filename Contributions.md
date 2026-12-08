@@ -36,6 +36,8 @@ Roles are a guideline; everyone takes part in everything.
 | 2 | Analysis of existing solutions | [Existing solutions](../blob/main/Research/analysis_of_existing_solutions.md) |
 | 2 | Secondary user research analysis | [User research](../blob/main/Research/secondary_user_research_analysis.md) |
 | 2 | User requirements with acceptance criteria | [User requirements](../blob/main/Research/user_requirements.md) |
+| 7 | Website hosting | [Website](https://delegatingai.online/) |
+
 
 ### Alexandr Tichonov
 | Week | Contribution | Evidence |
