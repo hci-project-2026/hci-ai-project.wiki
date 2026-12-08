@@ -4,25 +4,90 @@ One entry per week, newest first: what was done and by whom, decisions, what we 
 
 ---
 
+## Week 7 (7–13 Dec): Evaluation preparation
+
+| Done | By | Link |
+|---|---|---|
+| Prepared the study materials: protocol, consent form, task instruction, questionnaires (NASA-TLX, responsibility, SUS), interview guide, observation sheet |  | `evaluation/materials/` *(not yet uploaded)* |
+| Wrote the analysis script that scores the app's logs against the answer keys and the questionnaires, tested on simulated data | | `evaluation/analysis/` *(not yet uploaded)* |
+
+**Decisions**
+- Main study: within-subject, A, B and C each with a different client file, counterbalanced order, 6–10 new participants.
+- Measures: mistakes found, false rejections, time, responsibility question, NASA-TLX, SUS for Condition C.
+- People who took part in the earlier tests do not take part in the main study.
+
+**Learned:** our acceptance criteria from week 2 can be scored automatically from the app's logs, because participants now mark every statement.
+
+**Problems:** the answer keys are in the public repository, so participants could find them. To fix before the study.
+
+**Next (week 8):** pilot one session, run the main study, analyse the results, final presentation on Tue 15 Dec, report and code due Fri 18 Dec.
+
+**AI tools:**
+---
+
+## Week 6 (30 Nov – 6 Dec): Initial user tests and Presentation 3
+
+| Done | By | Link |
+|---|---|---|
+| Added to Condition C: sign-off dialog, source checks, claim sorting, "Changes since last year" tab, full-summary view | Alexandr Tichonov | [commit 72ac5fc](../commit/72ac5fc) |
+| Updated the README with prototype status and setup instructions | Alexandr Tichonov | [README](../blob/main/README.md) |
+| Initial user tests: 3 participants, two rounds, observation and short interview | [names] | |
+| Prepared the slides for Presentation 3 | Muslima Akhmedova |  |
+| Presentation 3 (Tue 1 Dec): live demo and initial user tests | Alexandr Tichonov| |
+
+**Decisions**
+- Participants found it hard to check the AI's claims about last year, so we added the "Changes since last year" tab and linked it from each claim.
+- Made the audit log button clearer.
+
+**Learned:** with only "sign off" and "reject" we could not measure which mistakes people found, so marking each statement is needed for the study (added in week 5).
+
+**Problems:** the test participants are not representative users, and three is a small sample; we treat these tests as a pilot.
+
+**Next (week 7):** study protocol, consent form, questionnaires, analysis plan.
+
+**AI tools:**
+---
+
+## Week 5 (23–29 Nov): Prototype v1 and v2
+
+| Done | By | Link |
+|---|---|---|
+| Participant ID, automatic logging (audit log) and marking each sentence correct or incorrect in A and B | Alexandr Tichonov | |
+| Condition C: claim cards, claim detail, sign-off gate and audit log | Alexandr Tichonov | [#17](../issues/17) |
+| README: installation and run instructions | Alexandr Tichonov | |
+
+
+**Decisions**
+- Tech stack: React frontend and FastAPI (Python) backend, running locally; study documents loaded from the synthetic study-materials files.
+- Every interaction is logged with a timestamp and an anonymous participant ID.
+
+**Learned:** loading every condition from the same data file keeps the summary and the planted mistakes identical across A, B and C.
+
+**Problems:** none recorded.
+
+**Next (week 6):** remaining Condition C features, first user tests, Presentation 3.
+
+**AI tools:** Claude Code for implementation, as declared in the README.
+
+---
+
 ## Week 4 (16–22 Nov): Implementation - Prototype 1
 | Done | By | Link |
 |---|---|---|
-| Conditions A and B were implemented| Alexandr Tichonov | |
-|  | Alexandr Tichonov|  |
-| | Alexandr Tichonov | |
+| FastAPI backend and React frontend for Conditions A and B | Alexandr Tichonov | |
+| Presentation 2 (Tue 17 Nov): project introduction, research, design | Muslima Akhmedova| |
+| Revised the designs after feedback | Muslima Akhmedova | [Design](../blob/main/Design/design.md) |
+| Updated the research documents and the user requirements | Hashir Sarfaraz Mian | [Research](../tree/main/Research) |
 
-**Decisions**
-- 
-- 
+**Decisions:** start implementation of Condition C.
 
+**Learned:** 
 
-**Learned:**
+**Problems:** none recorded.
 
-**Problems:** none this week.
+**Next (week 5):** prototype v1 and v2, automatic logging.
 
-**Next (week 5):** Presentation 3 on Tue 1 Dec; start prototype v2 with the Condition C; pilot test with a classmate.
-
-**AI tools:** 
+**AI tools:** None
 ---
 
 ## Week 3 (9–15 Nov): Design
