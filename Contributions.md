@@ -26,6 +26,8 @@ Roles are a guideline; everyone takes part in everything.
 | 3 | Sketches of three design alternatives, storyboard, user flow, wireframes for Conditions A, B and C, clickable prototype; design document and images | [Design](../blob/main/Design/design.md) |
 | 3 | Synthetic client documents and AI summaries with planted mistakes | [study-materials](../tree/main/study-materials) |
 | 3 | Slides for Presentation 2 | |
+| 5 | Slides for Presentation 3 | |
+
 
 ### Hashir Sarfaraz Mian
 | Week | Contribution | Evidence |
@@ -65,7 +67,7 @@ The presenter is chosen at random from those who have not presented yet.
 |---|---|---|---|
 | 1 | Tue 27 Oct | Alexandr Tichonov | Alexandr Tichonov |
 | 2 | Tue 17 Nov | Muslima Akhmedova | Muslima Akhmedova |
-| 3 | Tue 1 Dec | | |
+| 3 | Tue 1 Dec | Alexandr Tichonov | Muslima Akhmedova |
 | Final | Tue 15 Dec | | |
 
 ## 4. Report sections
@@ -90,3 +92,5 @@ The presenter is chosen at random from those who have not presented yet.
 | Mon 9 Nov | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir, Alen Yildiz |
 | Mon 23 Nov | Alexandr Tichonov, Hashir Sarfaraz Mian |
 | Sat 28 Nov | Alexandr Tichonov, Muslima Akhmedova |
+| Mon 30 Nov | Alexandr Tichonov, Muslima Akhmedova |
+| Mon 7 Dec | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir |
