@@ -43,8 +43,11 @@ Roles are a guideline; everyone takes part in everything.
 | Week | Contribution | Evidence |
 |---|---|---|
 | 1 | Prepared the slides for Presentation 1 and presented it | Submission was made on moodle |
+| 1 | Written the implementation for Presentation 1 and presented it | Submission was made on moodle |
 | 4 | Implementation of Conditions A and B| [implementation](../blob/main/implementation) |
 | 5 | Implementation of Condition C and made improvements based on user feedback | [implementation](../blob/main/implementation) |
+| 5 | Implemented stretch features for Condition C and wrote the installation instructions | [implementation](../blob/main/implementation) |
+
 
 ### Demirhan Demir
 | Week | Contribution | Evidence |
