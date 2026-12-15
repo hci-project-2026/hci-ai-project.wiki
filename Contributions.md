@@ -43,10 +43,8 @@ Roles are a guideline; everyone takes part in everything.
 | Week | Contribution | Evidence |
 |---|---|---|
 | 1 | Prepared the slides for Presentation 1 and presented it | Submission was made on moodle |
-| 1 | Written the implementation for Presentation 1  | Submission was made on moodle |
 | 4 | Implementation of Conditions A and B| [implementation](../blob/main/implementation) |
 | 5 | Implementation of Condition C and made improvements based on user feedback | [implementation](../blob/main/implementation) |
-| 5 | Implementation of stretch features for Condition C, and wrote the installation instructions in the README file | [implementation](../blob/main/implementation) |
 
 
 ### Demirhan Demir
@@ -99,3 +97,4 @@ The presenter is chosen at random from those who have not presented yet.
 | Sat 28 Nov | Alexandr Tichonov, Muslima Akhmedova |
 | Mon 30 Nov | Alexandr Tichonov, Muslima Akhmedova |
 | Mon 7 Dec | Alexandr Tichonov, Muslima Akhmedova, Hashir Sarfaraz Mian, Demirhan Demir |
+| Sun 13 Dec | Alexandr Tichonov, Hashir Sarfaraz Mian, Demirhan Demir |
