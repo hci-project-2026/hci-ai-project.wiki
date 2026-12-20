@@ -2,7 +2,7 @@
 
 What each team member did, updated every week. The [commit history](../commits/main) and the [Weekly Log](Weekly-Log) are the evidence.
 
-*Last updated: 14 Nov 2026*
+*Last updated: 20 Dec 2026*
 
 ## 1. Roles
 
