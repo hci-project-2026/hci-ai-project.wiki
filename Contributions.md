@@ -37,6 +37,7 @@ Roles are a guideline; everyone takes part in everything.
 | 2 | Secondary user research analysis | [User research](../blob/main/Research/secondary_user_research_analysis.md) |
 | 2 | User requirements with acceptance criteria | [User requirements](../blob/main/Research/user_requirements.md) |
 | 7 | Website hosting | [Website](https://delegatingai.online/) |
+| 8 | Project demo video | [Project-Demo-Video](../blob/main/Project-Demo-Video/README.md) |
 
 
 ### Alexandr Tichonov
