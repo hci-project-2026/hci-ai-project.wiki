@@ -82,8 +82,8 @@ Visibility and feedback, human control, error tolerance, calibrated trust, respo
 | Research lead | Hashir Sarfaraz Mian | |
 | Design lead | Muslima Akhmedova |  |
 | Implementation lead | Alexandr Tichonov | |
-| Evaluation lead | Demirhan Demir | Alen Yildiz |
-| Documentation lead | Muslima Akhmedova |  |
+| Evaluation lead | Demirhan Demir |  |
+| Documentation lead | Muslima Akhmedova | Hashir Sarfaraz Mian |
 
 (One person can take two. Everyone takes part in everything.)
 
