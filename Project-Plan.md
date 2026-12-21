@@ -116,7 +116,7 @@ The AI tools we used, and for which parts, are listed in the [README AI-use stat
 | Week starting | Planned output | What happened |
 |---|---|---|
 | 26 Oct | This plan | Brief chosen, roles agreed, Presentation 1 given |
-| 2 Nov | Requirements list, related-work notes | Done: literature review, 11 existing tools, requirements. We used published user studies instead of our own interviews (a limitation) |
+| 2 Nov | Requirements list, related-work notes | Done: literature review, 11 existing tools, requirements. |
 | 9 Nov | Design rationale | Done: three alternatives, storyboard, wireframes, clickable prototype tested with 2 people, synthetic study documents |
 | 16 Nov | Prototype v1 | Done: Conditions A and B; Presentation 2 |
 | 23 Nov | Prototype v2, study protocol | Done: Condition C, logging, sentence marking in A and B |
