@@ -3,7 +3,7 @@
 # Project Plan (Draft 1)
 
 **Name of the project:** Delegating to AI Agents: Interfaces That Make Checking Easy
-**Team:** Muslima Akhmedova, Demirhan Demir, Hashir Sarfaraz Mian, Thaqi Sadathulla Syed, Alexandr Tichonov, Alen Yildiz
+**Team:** Muslima Akhmedova, Demirhan Demir, Hashir Sarfaraz Mian, Alexandr Tichonov
 **Last updated:** 2 Nov 2026
 
 ## 1. Problem
