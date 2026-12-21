@@ -76,17 +76,16 @@ Visibility and feedback, human control, error tolerance, calibrated trust, respo
 - Synthetic data only. We never publish names, signed consent forms, photos or recordings.
  
 ## 11. Roles
-| Role | Person | Second Person |
-|---|---|---|
-| Project manager | Whole team |  |
-| Research lead | Hashir Sarfaraz Mian | |
-| Design lead | Muslima Akhmedova |  |
-| Implementation lead | Alexandr Tichonov | |
-| Evaluation lead | Demirhan Demir |  |
-| Documentation lead | Hashir Sarfaraz Mian | |
+| Role | Person |
+|---|---|
+| Project manager | Whole team | 
+| Research lead | Hashir Sarfaraz Mian |
+| Design lead | Muslima Akhmedova |
+| Implementation lead | Alexandr Tichonov |
+| Evaluation lead | Demirhan Demir | 
+| Documentation lead | Hashir Sarfaraz Mian |
  
-(One person can take two. Everyone takes part in everything.)
- 
+
 ## 12. Timeline
 | Week starting | Plan | Output |
 |---|---|---|
