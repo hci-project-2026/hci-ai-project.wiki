@@ -50,8 +50,15 @@ Roles are a guideline; everyone takes part in everything.
 
 ### Demirhan Demir
 | Week | Contribution | Evidence |
-|---|---|---|
-| | [No tasks recorded yet] | |
+| --- | --- | --- |
+| 6 | Evaluation methodology and experimental design | [Evaluation](https://github.com/amedlima/hci-ai-project/tree/main/Evaluation) |
+| 7 | Preparation of consent forms, participant instructions and questionnaires | [Study materials](https://github.com/amedlima/hci-ai-project/tree/main/Evaluation) |
+| 7 | Participant recruitment and counterbalancing | [Evaluation](https://github.com/amedlima/hci-ai-project/tree/main/Evaluation) |
+| 7–8 | Pilot testing and coordination of user studies | [Evaluation](https://github.com/amedlima/hci-ai-project/tree/main/Evaluation) |
+| 8 | Analysis of submissions, audit logs and questionnaire responses | [Evaluation results](https://github.com/amedlima/hci-ai-project/tree/main/Evaluation) |
+| 8 | Preparation and delivery of the final evaluation presentation | Final presentation |
+| 9 | Writing the evaluation, limitations and future work sections | Final report |
+| 9 | Documentation of evaluation materials and results | [Evaluation](https://github.com/amedlima/hci-ai-project/tree/main/Evaluation) |
 
 ### Alen Yildiz
 | Week | Contribution | Evidence |
