@@ -2,8 +2,6 @@
 
 We are designing and testing an interface for checking an AI agent's summary of client documents, so that mistakes are easy to find and it is clear who is responsible. A full description is in the [README](https://github.com/amedlima/hci-ai-project#readme).
 
-**Current status (week 4):** research and design are complete; prototype v1 is in progress.
-
 ## Wiki pages
 
 - [Project Plan](Project-Plan): problem, users, research question, conditions, measures and timeline
